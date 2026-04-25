@@ -1,0 +1,103 @@
+footer {
+        width: 1280px;
+        margin: 0 auto;
+    .container {
+
+
+        .footer_baseline {
+            margin: 96px 80px 127px 80px;
+            display: flex;
+            gap: 32px;
+
+
+            .footer_baseline--left {
+                padding: 0 192px 121px 0;
+
+                .logo_site {
+                    margin-top: 32px;
+                    display: flex;
+                    gap: 24px;
+                }
+            }
+            
+            .footer_baseline--right {
+
+                .footer_teble {
+
+                    display: flex;
+                    gap: 32px;
+
+                    .footer_teble--mistake {
+                        width: 160px;
+                        height: 208px;
+
+                        span {
+                            cursor: pointer;
+                            display: block;
+                            color: #666666;
+                            font-size: 14px;
+                            line-height: 20px;
+                            margin-bottom: 16px;
+                        }
+
+                        p {
+                            cursor: pointer;
+                            display: block;
+                            margin-bottom: 8px;
+                            color: #EEEEEE;
+                            font-size: 14px;
+                            line-height: 20px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .footer_end {
+            margin-left: 80px;
+            margin-right: 80px;
+
+            .footer_end--baseline {
+
+                hr {
+                    display: block;
+                    margin: 0 auto;
+                    width: 1120px;
+                    height: 1px;
+                    background-color: #2A2A2A;
+                    border: none;
+                    
+                }
+            }
+
+            .footer_end--end {
+                display: flex;
+                justify-content: space-between;
+                padding: 33px 0 16px 0;
+                margin-bottom: 96px;
+
+                a {
+                    text-decoration: none;
+                    color: #666666;
+                    font-size: 16px;
+                    line-height: 24px;
+                }
+            }
+
+            .footer_end--logos {
+                display: flex;
+                gap: 20px;
+                align-items: center;
+
+                img {
+                    cursor: pointer;
+                }
+                
+                button {
+                    background-color: #181818;
+                    border: none;
+                }
+            }
+        }
+    }
+}
